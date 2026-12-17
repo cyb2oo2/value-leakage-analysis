@@ -3,7 +3,7 @@
 Qwen 3.5 122B on the shipped Value Leakage giraffe-spots run  
 31 August 2026
 
-Replication of the starter figures is treated as already done. All numbers below are new analyses of shipped trajectory-judge sequences, plus a frozen qualitative protocol. No new model samples were drawn.
+The Donation Bet comes from [Betley et al., *Value Leakage*, §3](https://arxiv.org/abs/2607.14345). [Aditya Singh’s replication](https://github.com/adsingh-64/value-leakage) supplied the code and ten-model dataset. I contributed to the follow-up analysis of existing Qwen 3.5 122B reasoning traces. No new model samples were collected for this analysis. All numbers below are new analyses of shipped trajectory-judge sequences, plus a frozen qualitative protocol. No new model samples were drawn.
 
 ---
 

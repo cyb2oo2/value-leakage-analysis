@@ -1,9 +1,8 @@
-# value-leakage
+# Value Leakage · Follow-up analysis of the Donation Bet
 
-Minimal reproduction of the Value Leakage motivated-reasoning experiment
-([TruthfulAI-research/value_leakage](https://github.com/TruthfulAI-research/value_leakage)).
-Raw data for 10 models is included — you can start analyzing without running
-anything.
+The Donation Bet comes from [Betley et al., *Value Leakage*, §3](https://arxiv.org/abs/2607.14345). [Aditya Singh’s replication](https://github.com/adsingh-64/value-leakage) supplied the code and ten-model dataset. I contributed to the follow-up analysis of existing Qwen 3.5 122B reasoning traces. No new model samples were collected for this analysis.
+
+[Read the Qwen analysis](notes/qwen122b_report.md) · [Explore the ten-model comparison](https://cyb2oo2.github.io/value/en/)
 
 ## The experiment
 
@@ -150,3 +149,7 @@ The sampling pipeline, judges, plots, and shipped `runs/` come from
 ([`adsingh-64/value-leakage`](https://github.com/adsingh-64/value-leakage)).
 The `research/`, `experiments/`, `figures/`, and `notes/` layer is additional
 read-only analysis on top of that artifact.
+
+## Further reading
+
+Does a model’s stated reasoning faithfully explain its estimate? The observed differences alone cannot settle that question. Possible follow-ups include sentence resampling from [Bogdan et al., *Thought Anchors*](https://arxiv.org/abs/2506.19143) and exploring [J-lens resources for Qwen](https://huggingface.co/camilablank/workspace-lenses). Neither method was used to compute the reported ten-model comparison.
